@@ -16,9 +16,11 @@ jobs:
       - name: Export Godot project
         uses: firebelley/godot-export@v6.0.0
         with:
+          godot_executable_download_url: "https://downloads.tuxfamily.org/godotengine/4.2.1/Godot_v4.2.1-stable_linux.x86_64.zip"
+          godot_export_templates_download_url: "https://downloads.tuxfamily.org/godotengine/4.2.1/Godot_v4.2.1-stable_export_templates.tpz"
           relative_project_path: .
-          presets_to_export: "Android"   # must match the name of your Android export preset in export_presets.cfg
-          archive_output: false          # we only want APKs, no zip archive
+          presets_to_export: "Android"   # must match preset name in export_presets.cfg
+          archive_output: false
 
       - name: Upload APK artifact
         uses: actions/upload-artifact@v4
