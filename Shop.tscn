@@ -1,0 +1,38 @@
+[gd_scene load_steps=3 format=3]
+
+[ext_resource type="Script" path="res://scripts/Shop.gd" id="1"]
+
+[node name="Shop" type="Control"]
+script = ExtResource("1")
+
+[node name="VBox" type="VBoxContainer" parent="."]
+anchor_left = 0.05
+anchor_top = 0.05
+anchor_right = 0.95
+anchor_bottom = 0.95
+
+[node name="Title" type="Label" parent="VBox"]
+text = "Shop - Buy Gems & Items (Mock)"
+
+[node name="Buy100" type="Button" parent="VBox"]
+text = "Buy 100 Gems (Mock) ₹79"
+
+[node name="Buy500" type="Button" parent="VBox"]
+text = "Buy 500 Gems (Mock) ₹299"
+
+[node name="Buy1200" type="Button" parent="VBox"]
+text = "Buy 1200 Gems (Mock) ₹699"
+
+[node name="Separator" type="Separator" parent="VBox"]
+
+[node name="VisionBtn" type="Button" parent="VBox"]
+text = "Buy Vision Lens - 50 Gems (3 uses/game)"
+
+[node name="ArrowBtn" type="Button" parent="VBox"]
+text = "Buy Eclipse Arrow - 50 Gems (3 uses/game)"
+
+[node name="ShieldBtn" type="Button" parent="VBox"]
+text = "Buy Ghost Shield - 100 Gems (1 use/game)"
+
+[node name="Back" type="Button" parent="VBox"]
+text = "Back to Menu"

@@ -1,0 +1,6 @@
+config_version=5
+
+[application]
+config/name="Eclipse Drop - Full v5"
+run/main_scene="res://scenes/MainMenu.tscn"
+config/icon="res://icon.svg"
