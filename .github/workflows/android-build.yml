@@ -13,16 +13,15 @@ jobs:
       - name: Checkout repository
         uses: actions/checkout@v3
 
-      - name: Export Godot Android APK
+      - name: Export Godot project
         uses: firebelley/godot-export@v6.0.0
         with:
-          version: "4.2.1"
-          export-type: "Android"
-          working-directory: .
-          output-path: build
+          relative_project_path: .
+          presets_to_export: "Android"   # must match the name of your Android export preset in export_presets.cfg
+          archive_output: false          # we only want APKs, no zip archive
 
       - name: Upload APK artifact
         uses: actions/upload-artifact@v4
         with:
           name: eclipse-drop-apk
-          path: build/**/*.apk
+          path: exports/**/*
